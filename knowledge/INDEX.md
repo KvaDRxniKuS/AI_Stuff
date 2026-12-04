@@ -18,6 +18,7 @@
 | `claude-code/cheap-model-routing` | “Claude as a loader” shorts — routing, not a named repo | claude-code, tokens, router | [claude-code/cheap-model-routing.md](claude-code/cheap-model-routing.md) |
 | `claude-code/roast-room` | Roast Room — celebrity-persona council in Claude Code | claude-code, council | [claude-code/roast-room.md](claude-code/roast-room.md) |
 | `claude-code/claude-code-mods` | Cache Keeper / Goal Meter / Collision Guard (Nate Herk mods) | claude-code, mods, cache | [claude-code/claude-code-mods.md](claude-code/claude-code-mods.md) |
+| `claude-code/github-growing-skills` | Hallmark / Anatomy / Ponytail / Cloudflare security-audit | claude-code, skills | [claude-code/github-growing-skills.md](claude-code/github-growing-skills.md) |
 | `gamedev/blueprintue` | blueprintUE — Pastebin for Unreal Blueprints | unreal, blueprint, pastebin | [gamedev/blueprintue.md](gamedev/blueprintue.md) |
 | `gamedev/coop-anything` | Co-op Anything — agent playbook to add co-op to SP games | games, mods, claude-code | [gamedev/coop-anything.md](gamedev/coop-anything.md) |
 | `gamedev/anyps5` | AnyPS5 — PS5 executable relinker to Linux/Windows (early 0.1.x) | ps5, relinker, gpl2 | [gamedev/anyps5.md](gamedev/anyps5.md) |

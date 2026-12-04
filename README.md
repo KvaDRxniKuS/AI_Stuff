@@ -28,6 +28,7 @@ Durable **knowledge library for AI agents**. Humans dump interesting tools and w
 | [Cheap-model routing](knowledge/claude-code/cheap-model-routing.md) | “Claude грузчик” shorts: native `/model` first, random routers skip. |
 | [Roast Room](knowledge/claude-code/roast-room.md) | Claude Code council of simulated Bezos/PG/Buffett. Not this Arena. |
 | [Claude Code mods](knowledge/claude-code/claude-code-mods.md) | Cache Keeper etc. Real GitHub. Skip Telegram “моды” bots. |
+| [GitHub-growing skills](knowledge/claude-code/github-growing-skills.md) | Hallmark, Anatomy, Ponytail, CF audit. Skip Telegram “скиллы” bots. |
 | [blueprintUE](knowledge/gamedev/blueprintue.md) | Pastebin for Unreal Engine Blueprint graphs (copy/paste clipboard). |
 | [Co-op Anything](knowledge/gamedev/coop-anything.md) | Agent skills to revive/build co-op mods. Not a one-click multiplayer. |
 | [AnyPS5](knowledge/gamedev/anyps5.md) | Relink PS5 executables to Linux/Windows. Not an emulator; early 0.1.x. |

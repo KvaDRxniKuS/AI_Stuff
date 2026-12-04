@@ -60,7 +60,7 @@ Verified pieces:
 | “Fable 5” | Claude **Fable** model line (set in Claude Code `/model`), not a GitHub tool |
 | “taste skill” + browser loop | frontend-design / distinctive-UI skills + Playwright or computer-use |
 
-Official-ish frontend skill: Anthropic `frontend-design` plugin (marketplace `anthropics/claude-code` or cookbooks). It fights generic “AI slop” UI; it does **not** make sites “Apple-level” by itself.
+Official-ish frontend skill: Anthropic `frontend-design` plugin (marketplace `anthropics/claude-code` or cookbooks). It fights generic “AI slop” UI; it does **not** make sites “Apple-level” by itself. Later shorts name **Hallmark** ([Nutlope/hallmark](https://github.com/Nutlope/hallmark)) for the same job — see [github-growing-skills.md](github-growing-skills.md).
 
 ## 5. Five GitHub tools (video 5)
 
