@@ -37,3 +37,4 @@ OmniRoute / CCR: local gateway, mix providers. Same class as playlist #12/#31. N
 - **Redo tax.** Cheap implementer + expensive reviewer can beat “all Opus” **or lose**.
 - **ToS / keys.** Pointing Claude Code at a third-party proxy = your prompts go there.
 - Channel CTA is generic “subscribe to AI tips”, not a runbook.
+- Different pitch from [claude-code-mods.md](claude-code-mods.md) (Cache Keeper): that one keeps **prompt cache** warm; this one routes **grunt work** to cheaper models.

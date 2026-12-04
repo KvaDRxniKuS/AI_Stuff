@@ -4,7 +4,7 @@
 - **Verified as of:** 2026-10-22
 - **Sources:**
   - https://github.com/nateherkai/roast-room (MIT, AI Automation Society / Nate Herk)
-  - Cousins: [playlist-stack council](playlist-stack.md), [arena-skill](arena-skill.md)
+  - Cousins: [playlist-stack council](playlist-stack.md), [arena-skill](arena-skill.md), [claude-code-mods](claude-code-mods.md)
 
 ## Кратко
 
