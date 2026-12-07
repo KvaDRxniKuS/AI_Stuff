@@ -34,4 +34,5 @@ Durable **knowledge library for AI agents**. Humans dump interesting tools and w
 | [AnyPS5](knowledge/gamedev/anyps5.md) | Relink PS5 executables to Linux/Windows. Not an emulator; early 0.1.x. |
 | [ArtCraft](knowledge/media/artcraft.md) | storytold “IDE for artists”. App is free; their cloud credits are optional. |
 | [Craft Anything](knowledge/tools/craft-anything.md) | storytold inspect-then-rebuild engine. Alpha. Not ArtCraft. |
+| [OpenJarvis](knowledge/tools/openjarvis.md) | Stanford local-first agents + morning digest. Not a wake-word butler. |
 | [Vibe-code fine scare](knowledge/legal/vibe-code-fine-scare.md) | COPPA/CAN-SPAM ceilings are real. The $100k invoice and “one prompt” are not. |
