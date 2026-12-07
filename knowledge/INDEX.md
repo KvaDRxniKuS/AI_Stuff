@@ -24,3 +24,4 @@
 | `gamedev/anyps5` | AnyPS5 — PS5 executable relinker to Linux/Windows (early 0.1.x) | ps5, relinker, gpl2 | [gamedev/anyps5.md](gamedev/anyps5.md) |
 | `media/artcraft` | ArtCraft — free OSS studio; credits optional / BYOK | artcraft, image-gen, video, byok | [media/artcraft.md](media/artcraft.md) |
 | `tools/craft-anything` | Craft Anything — inspect then rebuild (early alpha) | storytold, reverse-engineering, claude-code | [tools/craft-anything.md](tools/craft-anything.md) |
+| `legal/vibe-code-fine-scare` | “$100k before first sale” shorts — ceilings ≠ invoice | shorts, coppa, gdpr, can-spam | [legal/vibe-code-fine-scare.md](legal/vibe-code-fine-scare.md) |
