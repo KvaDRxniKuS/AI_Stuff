@@ -35,4 +35,5 @@ Durable **knowledge library for AI agents**. Humans dump interesting tools and w
 | [ArtCraft](knowledge/media/artcraft.md) | storytold “IDE for artists”. App is free; their cloud credits are optional. |
 | [Craft Anything](knowledge/tools/craft-anything.md) | storytold inspect-then-rebuild engine. Alpha. Not ArtCraft. |
 | [OpenJarvis](knowledge/tools/openjarvis.md) | Stanford local-first agents + morning digest. Not a wake-word butler. |
+| [Obsidian connectors](knowledge/tools/obsidian-connectors.md) | Official skills for Claude/ChatGPT. Shared vault ≠ shared chat. |
 | [Vibe-code fine scare](knowledge/legal/vibe-code-fine-scare.md) | COPPA/CAN-SPAM ceilings are real. The $100k invoice and “one prompt” are not. |
