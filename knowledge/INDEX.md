@@ -27,3 +27,4 @@
 | `tools/openjarvis` | OpenJarvis — Stanford local-first personal AI (not Iron Man) | local-llm, ollama, stanford | [tools/openjarvis.md](tools/openjarvis.md) |
 | `tools/obsidian-connectors` | Official Obsidian agent skills + Karpathy LLM Wiki | obsidian, skills, memory | [tools/obsidian-connectors.md](tools/obsidian-connectors.md) |
 | `legal/vibe-code-fine-scare` | “$100k before first sale” shorts — ceilings ≠ invoice | shorts, coppa, gdpr, can-spam | [legal/vibe-code-fine-scare.md](legal/vibe-code-fine-scare.md) |
+| `models/chatgpt-textgrain` | OpenAI textGrain — EU ChatGPT watermark, not Unicode | openai, watermark, eu | [models/chatgpt-textgrain.md](models/chatgpt-textgrain.md) |

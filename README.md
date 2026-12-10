@@ -37,3 +37,4 @@ Durable **knowledge library for AI agents**. Humans dump interesting tools and w
 | [OpenJarvis](knowledge/tools/openjarvis.md) | Stanford local-first agents + morning digest. Not a wake-word butler. |
 | [Obsidian connectors](knowledge/tools/obsidian-connectors.md) | Official skills for Claude/ChatGPT. Shared vault ≠ shared chat. |
 | [Vibe-code fine scare](knowledge/legal/vibe-code-fine-scare.md) | COPPA/CAN-SPAM ceilings are real. The $100k invoice and “one prompt” are not. |
+| [textGrain](knowledge/models/chatgpt-textgrain.md) | ChatGPT text watermark in the EU. Telegram “remover” skills skip. |
