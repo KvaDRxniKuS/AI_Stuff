@@ -26,6 +26,7 @@
 | `tools/craft-anything` | Craft Anything — inspect then rebuild (early alpha) | storytold, reverse-engineering, claude-code | [tools/craft-anything.md](tools/craft-anything.md) |
 | `tools/openjarvis` | OpenJarvis — Stanford local-first personal AI (not Iron Man) | local-llm, ollama, stanford | [tools/openjarvis.md](tools/openjarvis.md) |
 | `tools/obsidian-connectors` | Official Obsidian agent skills + Karpathy LLM Wiki | obsidian, skills, memory | [tools/obsidian-connectors.md](tools/obsidian-connectors.md) |
+| `tools/rattle` | Anthropic Rattle — verified Rust-like language (research preview) | anthropic, formal-verification | [tools/rattle.md](tools/rattle.md) |
 | `legal/vibe-code-fine-scare` | “$100k before first sale” shorts — ceilings ≠ invoice | shorts, coppa, gdpr, can-spam | [legal/vibe-code-fine-scare.md](legal/vibe-code-fine-scare.md) |
 | `legal/vibe-code-security-smoke` | “/admin in the login box” shorts — OWASP names for your app | vibe-coding, owasp, idor | [legal/vibe-code-security-smoke.md](legal/vibe-code-security-smoke.md) |
 | `models/chatgpt-textgrain` | OpenAI textGrain — EU ChatGPT watermark, not Unicode | openai, watermark, eu | [models/chatgpt-textgrain.md](models/chatgpt-textgrain.md) |

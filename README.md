@@ -36,6 +36,7 @@ Durable **knowledge library for AI agents**. Humans dump interesting tools and w
 | [Craft Anything](knowledge/tools/craft-anything.md) | storytold inspect-then-rebuild engine. Alpha. Not ArtCraft. |
 | [OpenJarvis](knowledge/tools/openjarvis.md) | Stanford local-first agents + morning digest. Not a wake-word butler. |
 | [Obsidian connectors](knowledge/tools/obsidian-connectors.md) | Official skills for Claude/ChatGPT. Shared vault ≠ shared chat. |
+| [Rattle](knowledge/tools/rattle.md) | Anthropic’s proof-carrying systems language. Preview, not production. |
 | [Vibe-code fine scare](knowledge/legal/vibe-code-fine-scare.md) | COPPA/CAN-SPAM ceilings are real. The $100k invoice and “one prompt” are not. |
 | [Vibe-code /admin list](knowledge/legal/vibe-code-security-smoke.md) | IDOR, leaked keys, SQLi… names for *your* app. Not a pentest script. |
 | [textGrain](knowledge/models/chatgpt-textgrain.md) | ChatGPT text watermark in the EU. Telegram “remover” skills skip. |
